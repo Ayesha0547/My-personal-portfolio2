@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayesha Furqan — Frontend / Fullstack Developer</title>
+
+  <!-- Basic SEO -->
+  <meta name="description" content="Portfolio of Ayesha Furqan — Frontend & Fullstack Developer. HTML, CSS, JavaScript, React, Tailwind, Bootstrap, Figma, Firebase.">
+  <meta name="keywords" content="Ayesha Furqan, Frontend Developer, Fullstack Developer, Portfolio, HTML, CSS, JavaScript, React, Tailwind, Bootstrap, Figma">
+  <meta name="author" content="Ayesha Furqan">
+
+  <!-- Open Graph (for social preview) -->
+  <meta property="og:title" content="Ayesha Furqan — Frontend / Fullstack Developer">
+  <meta property="og:description" content="I build modern responsive websites & web apps. HTML, CSS, JavaScript, React, Tailwind, Bootstrap, Firebase.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="brand">
+        <h1>Ayesha <span>Furqan</span></h1>
+        <p class="tagline">Frontend Developer & UI/UX Enthusiast</p>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h2 class="hero-hi">Hi, I'm <span class="accent">Ayesha</span></h2>
+        <h3 class="hero-role"><span class="typing"></span></h3>
+        <p class="hero-desc">I build modern, responsive, and user-friendly websites & web apps — from Figma to production. I love software engineering and building polished UI.</p>
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn primary">See My Work</a>
+          <a href="#contact" class="btn outline">Hire Me</a>
+        </div>
+
+        <div class="skills-list">
+          <strong>Skills:</strong>
+          HTML · CSS · JavaScript · React · Tailwind · Bootstrap · Firebase · Express.js · Figma · Git/GitHub
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- simple avatar placeholder; replace with your image if you have -->
+        <div class="avatar">
+          <div class="avatar-circle"></div>
+          <p class="avatar-text">Ayesha Furqan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="lead">
+        I am <strong>Ayesha Furqan</strong>, student of Saylani Mass IT Training and a Fullstack developer. I love software engineering and building interfaces with HTML, CSS, JavaScript, React, Tailwind, Bootstrap and Firebase. I deliver clean, responsive, and user-friendly solutions.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2>Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Responsive Web Development</h3>
+          <p>Pixel-perfect, mobile-first websites using modern HTML, CSS & JS (Tailwind/Bootstrap).</p>
+        </div>
+        <div class="service-card">
+          <h3>Figma → Code</h3>
+          <p>Convert designs from Figma into production-ready HTML/React implementations.</p>
+        </div>
+        <div class="service-card">
+          <h3>React & Frontend Apps</h3>
+          <p>Single Page Apps (React) with clean component architecture and state management.</p>
+        </div>
+        <div class="service-card">
+          <h3>Firebase & Backend Basics</h3>
+          <p>Auth, Firestore, and simple backend integration with Express.js where needed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <h2>Portfolio</h2>
+      <p class="small-note">(Replace demo projects with your real project screenshots & links)</p>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="thumb">Preview</div>
+          <h4>E-Commerce Landing</h4>
+          <p>Responsive landing + product gallery · Tech: HTML, CSS, JS</p>
+        </article>
+
+        <article class="project-card">
+          <div class="thumb">Preview</div>
+          <h4>Portfolio Template</h4>
+          <p>Personal portfolio with smooth animations · Tech: HTML, CSS, JS</p>
+        </article>
+
+        <article class="project-card">
+          <div class="thumb">Preview</div>
+          <h4>Business Dashboard</h4>
+          <p>Interactive dashboard UI · Tech: React, Tailwind, Firebase</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p class="lead">Got a project or want to say hi? Send a message — I'll reply on Gmail.</p>
+
+      <!-- FormSubmit integration: replace email if needed -->
+      <form class="contact-form" action="https://formsubmit.co/furqanayesha05@gmail.com" method="POST">
+        <!-- formsubmit hidden options -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="New message from portfolio">
+        <!-- optional: after submit redirect to a thank-you page (if hosted) -->
+        <!-- <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html"> -->
+
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+        </div>
+        <textarea name="message" rows="6" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+      <p class="small-note">Note: First time someone submits the form, FormSubmit will send a confirmation email to the address above. Confirm once to start receiving messages.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>© <span id="year"></span> Ayesha Furqan</div>
+      <div>Built with ❤ — HTML • CSS • JavaScript</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
